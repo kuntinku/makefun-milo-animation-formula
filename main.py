@@ -23,7 +23,7 @@ WORKFLOW: Runway Gen-4/Kling 2.1 image-to-video, motion brush on rain only, slow
 TEMPLATE: "[CHARACTER LOCK] + [scene action], rainy night street, cinematic, 35mm, teal-orange, volumetric rain — seed 4317."
 """
 
-OUTPUT_PATH = "/output/entry.txt"
+OUTPUT_PATH = os.environ.get("OUTPUT_PATH", "/output/entry.txt")
 
 
 def main() -> None:
